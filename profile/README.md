@@ -27,7 +27,7 @@ Want to build an AI tool on top of Greyhound? Here is how to jump in:
 2. **Set up your environment:** We recommend using Python 3.10+ and a virtual environment.
 3. **Install the Core SDK:** Make sure you have the base API client installed.
    ```bash
-   pip install greyhound-sdk
+   pip install greyhoundapi
    ```
 4. **Grab an API Key:** Head over to [Greyhound API](http://greyhoundapi.com/) to generate your developer keys. Add them to your `.env` file.
 
